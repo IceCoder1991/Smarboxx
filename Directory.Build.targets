@@ -1,0 +1,5 @@
+<Project>
+  <Target Name="VerifyNoVendorDependenciesInPlatform" BeforeTargets="ResolveReferences" Condition="$([System.String]::Copy('$(MSBuildProjectDirectory)').Replace('\\','/').Contains('/platform/'))">
+    <Error Condition="'@(PackageReference)' != ''" Text="Platform projects must not take external package dependencies. Found: @(PackageReference)" />
+  </Target>
+</Project>

@@ -1,0 +1,11 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+  <ItemGroup>
+    <ProjectReference Include="../../platform/Smartboxx.Platform/Smartboxx.Platform.csproj" />
+    <ProjectReference Include="../../modules/documents/Smartboxx.Modules.Documents/Smartboxx.Modules.Documents.csproj" />
+    <ProjectReference Include="../../modules/contact-centre/Smartboxx.Modules.ContactCentre/Smartboxx.Modules.ContactCentre.csproj" />
+    <ProjectReference Include="../../modules/software-delivery/Smartboxx.Modules.SoftwareDelivery/Smartboxx.Modules.SoftwareDelivery.csproj" />
+    <ProjectReference Include="../../modules/testing/Smartboxx.Modules.Testing/Smartboxx.Modules.Testing.csproj" />
+    <ProjectReference Include="../../modules/api-intelligence/Smartboxx.Modules.ApiIntelligence/Smartboxx.Modules.ApiIntelligence.csproj" />
+    <ProjectReference Include="../../modules/value/Smartboxx.Modules.Value/Smartboxx.Modules.Value.csproj" />
+  </ItemGroup>
+</Project>

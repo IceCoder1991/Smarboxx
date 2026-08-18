@@ -1,0 +1,24 @@
+# .NET
+**/bin/
+**/obj/
+*.user
+*.suo
+TestResults/
+
+# Node / Angular
+node_modules/
+dist/
+.angular/
+coverage/
+npm-debug.log*
+
+# Editors / OS
+.vs/
+.vscode/
+.idea/
+.DS_Store
+
+# Local configuration
+.env
+.env.*
+!.env.example
